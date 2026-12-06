@@ -1,4 +1,4 @@
-# Excel eRechnung Tool V1.6
+# Excel eRechnung Tool V1.7
 
 **XRechnung & ZUGFeRD direkt aus Excel erstellen — offline, ohne ERP-Wechsel, mit KoSIT-Validierung.**
 
@@ -14,15 +14,23 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 
 ---
 
-## Neu in Version 1.6
+## Neu in Version 1.7
 
-- Positionsrabatte und Gesamtrabatte als Prozentsatz und/oder Betrag
-- Unterschiedliche Umsatzsteuersätze pro Position, einschließlich zugeordnetem Gesamtrabatt
-- Gutschriften, Abschlagsrechnungen und Schlussrechnungen mit Verrechnung bereits gezahlter Abschläge
-- Optionaler Leistungszeitraum und abweichende Lieferanschrift
-- Bearbeitbarer Verkäuferkontakt und erweiterte Mengeneinheiten
+- Versand als Entwurf in **Outlook** (Windows und Mac), **Thunderbird** oder **Apple Mail** (Mac) — senden von Hand
+- **Microsoft 365** (Entwurf oder direkter Versand) mit der eigenen App-Registrierung des Kunden
+- Kopie im **Gesendet-Ordner** (IMAP) und Blindkopie (BCC) an das eigene Postfach
+- **Gemeinsamer Speicherort** für mehrere Benutzer (Netzlaufwerk, Terminalserver, Nextcloud); die Lizenz bleibt rechnerspezifisch
+- **Nur prüfen**, **Rechnungsausgangsbuch** mit Warnung vor doppelter Rechnungsnummer, IBAN-Prüfung
+- Support-Paket mit bereinigtem Protokoll; unter Windows wird Excel nur noch einmal gestartet
+- Neue Anleitung, Musterrechnung V1.7 mit passender Mapping-Datei
+
+Alle Neuerungen sind optional; bestehende Vorlagen und Einstellungen funktionieren unverändert.
+
+### Früher: Version 1.6
+
+- Positions- und Gesamtrabatte, gemischte Umsatzsteuersätze, Gutschriften, Abschlags- und Schlussrechnungen
+- Optionaler Leistungszeitraum, abweichende Lieferanschrift, bearbeitbarer Verkäuferkontakt, erweiterte Mengeneinheiten
 - Verbesserter PDF-Export einzelner Rechnungsblätter
-- Neue Musterrechnung mit passender Mapping-Datei und aktualisierte Anleitung
 
 ## Features
 
@@ -33,6 +41,7 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 - ✅ **Eigene Excel-Vorlage** weiterverwenden — konfigurierbares Mapping, einmalig einrichten
 - ✅ **Vollständig offline** — keine Daten verlassen den PC, keine Cloud-Abhängigkeit
 - ✅ **Mehrere Firmen** in einer Installation — je Firma eigene Stammdaten und eigene Excel-Vorlage
+- ✅ **Versand per Outlook, Thunderbird, Apple Mail oder Microsoft 365** — als Entwurf oder direkt
 - ✅ **Windows 10/11 + macOS** — keine Python-Installation nötig
 
 ---
@@ -51,12 +60,12 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 
 | Datei | Beschreibung |
 |---|---|
-| `ExcelRechnung_Setup_v1.6.exe` | Windows Installer (Setup) |
-| `ExcelRechnung_v1.6.dmg` | macOS App |
-| `Musterrechnung_V1.6.xlsx` | Excel-Vorlage für V1.6 |
-| `excel_mapping_Musterrechnung_V1.6.yaml` | Passende Feldzuordnung zur Musterrechnung |
+| `ExcelRechnung_Setup_v1.7.exe` | Windows Installer (Setup) |
+| `ExcelRechnung_v1.7.dmg` | macOS App |
+| `Musterrechnung_V1.7.xlsx` | Excel-Vorlage für V1.7 |
+| `excel_mapping_Musterrechnung_V1.7.yaml` | Passende Feldzuordnung zur Musterrechnung |
 | `ExcelRechnung.bas` | Excel Add-in (VBA-Modul, manuelle Installation) |
-| `Installationsanleitung_ExcelRechnung_V1.6.pdf` | Schritt-für-Schritt Anleitung |
+| `Installationsanleitung_ExcelRechnung_V1.7.pdf` | Schritt-für-Schritt Anleitung |
 
 👉 [Alle Downloads auf der Release-Seite](../../releases/latest)
 
