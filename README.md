@@ -1,4 +1,4 @@
-# Excel eRechnung Tool V1.7
+# Excel eRechnung Tool V1.8
 
 **XRechnung & ZUGFeRD direkt aus Excel erstellen — offline, ohne ERP-Wechsel, mit KoSIT-Validierung.**
 
@@ -14,7 +14,18 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 
 ---
 
-## Neu in Version 1.7
+## Neu in Version 1.8
+
+- **Steuerart je Rechnung aus der Excel-Datei**: Normalsatz, § 13b, § 25a (Differenzbesteuerung) oder § 19 – per Schalter im Mapping; die feste Einstellung bleibt möglich
+- **Anzeigename je Firma** zur Unterscheidung in der Firmenauswahl; bei gleichen Namen ist jetzt auch das zweite Profil wählbar
+- Mehrere Profile mit derselben USt-IdNr. zählen als **eine** Firma der Lizenz
+- **Rückfrage bei fehlendem Liefer-/Leistungsdatum** (über 250 € brutto)
+- Verständliche Meldung, wenn als Ausgabe-Ordner eine Datei eingetragen ist
+- Neue Anleitung, Musterrechnung V1.8 mit passender Mapping-Datei
+
+Bestehende Vorlagen und Einstellungen funktionieren weiter.
+
+### Früher: Version 1.7
 
 - Versand als Entwurf in **Outlook** (Windows und Mac), **Thunderbird** oder **Apple Mail** (Mac) — senden von Hand
 - **Microsoft 365** (Entwurf oder direkter Versand) mit der eigenen App-Registrierung des Kunden
@@ -22,9 +33,6 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 - **Gemeinsamer Speicherort** für mehrere Benutzer (Netzlaufwerk, Terminalserver, Nextcloud); die Lizenz bleibt rechnerspezifisch
 - **Nur prüfen**, **Rechnungsausgangsbuch** mit Warnung vor doppelter Rechnungsnummer, IBAN-Prüfung
 - Support-Paket mit bereinigtem Protokoll; unter Windows wird Excel nur noch einmal gestartet
-- Neue Anleitung, Musterrechnung V1.7 mit passender Mapping-Datei
-
-Alle Neuerungen sind optional; bestehende Vorlagen und Einstellungen funktionieren unverändert.
 
 ### Früher: Version 1.6
 
@@ -60,12 +68,12 @@ Alle Neuerungen sind optional; bestehende Vorlagen und Einstellungen funktionier
 
 | Datei | Beschreibung |
 |---|---|
-| `ExcelRechnung_Setup_v1.7.exe` | Windows Installer (Setup) |
-| `ExcelRechnung_v1.7.dmg` | macOS App |
-| `Musterrechnung_V1.7.xlsx` | Excel-Vorlage für V1.7 |
-| `excel_mapping_Musterrechnung_V1.7.yaml` | Passende Feldzuordnung zur Musterrechnung |
+| `ExcelRechnung_Setup_v1.8.exe` | Windows Installer (Setup) |
+| `ExcelRechnung_v1.8.dmg` | macOS App |
+| `Musterrechnung_V1.8.xlsx` | Excel-Vorlage für V1.8 |
+| `excel_mapping_Musterrechnung_V1.8.yaml` | Passende Feldzuordnung zur Musterrechnung |
 | `ExcelRechnung.bas` | Excel Add-in (VBA-Modul, manuelle Installation) |
-| `Installationsanleitung_ExcelRechnung_V1.7.pdf` | Schritt-für-Schritt Anleitung |
+| `Installationsanleitung_ExcelRechnung_V1.8.pdf` | Schritt-für-Schritt Anleitung |
 
 👉 [Alle Downloads auf der Release-Seite](../../releases/latest)
 
