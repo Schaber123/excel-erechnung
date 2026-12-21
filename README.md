@@ -1,4 +1,4 @@
-# Excel eRechnung Tool V1.8
+# Excel eRechnung Tool V1.8.1
 
 **XRechnung & ZUGFeRD direkt aus Excel erstellen — offline, ohne ERP-Wechsel, mit KoSIT-Validierung.**
 
@@ -14,7 +14,17 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 
 ---
 
-## Neu in Version 1.8
+## Neu in Version 1.8.1
+
+- **Neue Steuerarten aus der Excel-Datei:** innergemeinschaftliche Lieferung (EU) und Ausfuhr in Drittländer – mit Prüfung der Pflichtangaben (USt-IdNr. und Land des Kunden, Leistungsdatum, eigene USt-IdNr.)
+- **GLN der Leistungsstelle** (BT-71) als neues Mapping-Feld, mit Prüfziffer-Kontrolle
+- **Briefpapier optional auch unter dem PDF aus Excel** (Schalter je Firma unter Einstellungen › Ausgabe, Standard aus)
+- **Archiv-Ordner frei wählbar** (leer = wie bisher `<Ausgabe>/Archiv`)
+- Neue Anleitung V1.8.1; Musterrechnung und Mapping bleiben V1.8
+
+Bestehende Vorlagen und Einstellungen funktionieren weiter.
+
+### Früher: Version 1.8
 
 - **Steuerart je Rechnung aus der Excel-Datei**: Normalsatz, § 13b, § 25a (Differenzbesteuerung) oder § 19 – per Schalter im Mapping; die feste Einstellung bleibt möglich
 - **Anzeigename je Firma** zur Unterscheidung in der Firmenauswahl; bei gleichen Namen ist jetzt auch das zweite Profil wählbar
@@ -22,8 +32,6 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 - **Rückfrage bei fehlendem Liefer-/Leistungsdatum** (über 250 € brutto)
 - Verständliche Meldung, wenn als Ausgabe-Ordner eine Datei eingetragen ist
 - Neue Anleitung, Musterrechnung V1.8 mit passender Mapping-Datei
-
-Bestehende Vorlagen und Einstellungen funktionieren weiter.
 
 ### Früher: Version 1.7
 
@@ -68,12 +76,12 @@ Bestehende Vorlagen und Einstellungen funktionieren weiter.
 
 | Datei | Beschreibung |
 |---|---|
-| `ExcelRechnung_Setup_v1.8.exe` | Windows Installer (Setup) |
-| `ExcelRechnung_v1.8.dmg` | macOS App |
+| `ExcelRechnung_Setup_v1.8.1.exe` | Windows Installer (Setup) |
+| `ExcelRechnung_v1.8.1.dmg` | macOS App |
 | `Musterrechnung_V1.8.xlsx` | Excel-Vorlage für V1.8 |
 | `excel_mapping_Musterrechnung_V1.8.yaml` | Passende Feldzuordnung zur Musterrechnung |
 | `ExcelRechnung.bas` | Excel Add-in (VBA-Modul, manuelle Installation) |
-| `Installationsanleitung_ExcelRechnung_V1.8.pdf` | Schritt-für-Schritt Anleitung |
+| `Installationsanleitung_ExcelRechnung_V1.8.1.pdf` | Schritt-für-Schritt Anleitung |
 
 👉 [Alle Downloads auf der Release-Seite](../../releases/latest)
 
