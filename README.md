@@ -1,4 +1,4 @@
-# Excel eRechnung Tool V1.8.1
+# Excel eRechnung Tool V1.8.2
 
 **XRechnung & ZUGFeRD direkt aus Excel erstellen — offline, ohne ERP-Wechsel, mit KoSIT-Validierung.**
 
@@ -14,15 +14,20 @@ Ideal für Freelancer, Handwerksbetriebe und KMU, die Excel behalten möchten un
 
 ---
 
-## Neu in Version 1.8.1
+## Neu in Version 1.8.2
+
+- **Textzeilen als Zusatztext per Haken:** Zeilen in der Positionstabelle nur mit Text (ohne Menge, Preis und Betrag) lassen sich unter Einstellungen › Mapping mit einem Haken als Zusatztext an die Position darüber hängen (BT-127), statt als eigene Position zu 0 € zu erscheinen. Bisher ging das nur über einen Eintrag in der Mapping-Datei.
+- Neue Anleitung V1.8.2; Musterrechnung und Mapping bleiben V1.8
+
+Bestehende Vorlagen und Einstellungen funktionieren weiter.
+
+### Früher: Version 1.8.1
 
 - **Neue Steuerarten aus der Excel-Datei:** innergemeinschaftliche Lieferung (EU) und Ausfuhr in Drittländer – mit Prüfung der Pflichtangaben (USt-IdNr. und Land des Kunden, Leistungsdatum, eigene USt-IdNr.)
 - **GLN der Leistungsstelle** (BT-71) als neues Mapping-Feld, mit Prüfziffer-Kontrolle
 - **Briefpapier optional auch unter dem PDF aus Excel** (Schalter je Firma unter Einstellungen › Ausgabe, Standard aus)
 - **Archiv-Ordner frei wählbar** (leer = wie bisher `<Ausgabe>/Archiv`)
 - Neue Anleitung V1.8.1; Musterrechnung und Mapping bleiben V1.8
-
-Bestehende Vorlagen und Einstellungen funktionieren weiter.
 
 ### Früher: Version 1.8
 
@@ -76,12 +81,12 @@ Bestehende Vorlagen und Einstellungen funktionieren weiter.
 
 | Datei | Beschreibung |
 |---|---|
-| `ExcelRechnung_Setup_v1.8.1.exe` | Windows Installer (Setup) |
-| `ExcelRechnung_v1.8.1.dmg` | macOS App |
+| `ExcelRechnung_Setup_v1.8.2.exe` | Windows Installer (Setup) |
+| `ExcelRechnung_v1.8.2.dmg` | macOS App |
 | `Musterrechnung_V1.8.xlsx` | Excel-Vorlage für V1.8 |
 | `excel_mapping_Musterrechnung_V1.8.yaml` | Passende Feldzuordnung zur Musterrechnung |
 | `ExcelRechnung.bas` | Excel Add-in (VBA-Modul, manuelle Installation) |
-| `Installationsanleitung_ExcelRechnung_V1.8.1.pdf` | Schritt-für-Schritt Anleitung |
+| `Installationsanleitung_ExcelRechnung_V1.8.2.pdf` | Schritt-für-Schritt Anleitung |
 
 👉 [Alle Downloads auf der Release-Seite](../../releases/latest)
 
